@@ -2,4 +2,4 @@ murpy
 os
 mathplotlib
 torchvision
-cv2
+cv2eqeqeqeq
