@@ -1,0 +1,5 @@
+murpy    
+os
+mathplotlib
+torchvision
+cv2
